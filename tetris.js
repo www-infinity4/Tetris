@@ -379,6 +379,7 @@ function gameLoop(timestamp) {
 
 // ─── Controls ─────────────────────────────────────────────────────────────────
 document.addEventListener('keydown', (e) => {
+  if (e.target.closest('input,textarea,button,a,[contenteditable="true"],#infinity-community')) return;
   if (gameOver) return;
 
   if (e.key === 'p' || e.key === 'P') {

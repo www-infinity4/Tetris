@@ -7,12 +7,16 @@
 body {
   background: #1a1a2e;
   display: flex;
+  flex-direction: column;
+  gap: 24px;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
   font-family: 'Courier New', Courier, monospace;
   color: #eee;
 }
+
+#infinity-community { width: 100%; }
 
 h1 {
   font-size: 2rem;
